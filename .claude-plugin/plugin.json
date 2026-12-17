@@ -1,0 +1,18 @@
+{
+  "name": "acadly",
+  "displayName": "Acadly",
+  "version": "1.0.0",
+  "description": "Use your Acadly study planner from Claude: today's overview, tasks, notes, flashcards and courses — read and organised on your Mac.",
+  "author": { "name": "Acadly" },
+  "license": "MIT",
+  "keywords": ["study", "students", "tasks", "notes", "flashcards", "planner"],
+  "userConfig": {
+    "access_token": {
+      "type": "string",
+      "title": "Acadly access token",
+      "description": "In Acadly open Settings → AI Agents (MCP), turn on “Allow AI agents to connect” and press Copy next to Access token.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
